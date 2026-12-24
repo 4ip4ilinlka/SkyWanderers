@@ -4,7 +4,6 @@
 |---|---|
 | **Играю, хочу обновиться** | `1-UPDATE-FOR-PLAYERS-5.zip` |
 | **Держу сервер, он уже работает** | `2-UPDATE-FOR-SERVER-5.zip` |
-| **Ставлю сервер с нуля** | `3-FULL-SERVER-5.zip` |
 
 `Source code` скачивать не нужно. Как поставить — на [главной странице](https://github.com/4ip4ilinlka/SkyWanderers#как-поставить).
 
